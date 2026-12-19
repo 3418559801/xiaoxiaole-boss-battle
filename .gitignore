@@ -1,0 +1,10 @@
+# WorkBuddy 项目数据与应用标记
+.workbuddy/
+*.genie
+
+# 发布副本目录（游戏本体为根目录 消消乐.html）
+xiaoxiaole-site/
+
+# 系统文件
+.DS_Store
+Thumbs.db
